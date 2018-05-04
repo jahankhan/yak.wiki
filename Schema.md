@@ -7,6 +7,7 @@
 |id|integer|not null, primary key|
 |username|string|not null, indexed|
 |email|string|not null, unique|
+|avatar_url|string|not null|
 |password_digest|string|not null, unique|
 |session_token|string|not null, unique, indexed|
 |created_at|datetime|not null|
