@@ -4,7 +4,7 @@ Welcome to the yak wiki!
 
 [Yak Heroku]
 
-+ [MVP List](mvp-list)
++ [MVP List](MVP-List)
 + [Schema](schema)
 + [Routes](routes)
 + [Sample State](sample-state)
