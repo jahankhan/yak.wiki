@@ -8,5 +8,4 @@ Welcome to the yak wiki!
 + [Schema](schema)
 + [Routes](routes)
 + [Sample State](sample-state)
-+ [Component Hierarchy](component-hierarchy)
-+ [Wireframes](wireframes)
++ [Wireframes/Component Hierarchy](wireframes)
