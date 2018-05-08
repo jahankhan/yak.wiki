@@ -18,6 +18,7 @@
 
 **channels**
 * `GET /api/channels/:channelId` - get specific channel information
+* `GET /api/channels` - get all channels
 * `POST /api/channels` - create channel
 
 **messages**
