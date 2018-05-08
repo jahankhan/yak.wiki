@@ -1,0 +1,1 @@
+![](https://github.com/jahankhan/yak/blob/master/wireframes/slack%20wire.png)
