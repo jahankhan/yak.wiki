@@ -30,6 +30,7 @@
 |body|text|not null|
 |author_id|integer|not null, foreign key (references users), indexed|
 |channel_id|integer|not null, foreign key (references channels), indexed|
+|dm|boolean|not null, default = false, indexed|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
@@ -40,12 +41,3 @@
 |id|integer|not null, primary key|
 |user_id|integer|not null, foreign key (references users), indexed|
 |channel_id|integer|not null, foreign key (references channels), indexed|
-
-## channel_messages
-
-|column_name|data_type|details|
-|---|---|---|
-|id|integer|not null, primary key|
-|message_id|integer|not null, foreign key (references messages), indexed|
-|channel_id|integer|not null, foreign key (references channels), indexed|
- 
