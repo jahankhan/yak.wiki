@@ -16,6 +16,11 @@
 * `GET /api/users/:userId` - get user information
 * `POST /api/users` - create user
 
+**session**
+* `GET /api/session/:sessionId` - get session information
+* `POST /api/session` - create session
+* `DELETE /api/session/:sessionId` - delete session
+
 **channels**
 * `GET /api/channels/:channelId` - get specific channel information
 * `GET /api/channels` - get all channels
