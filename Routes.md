@@ -4,7 +4,7 @@
 
 * `/login`
 * `/signup`
-* `/channel`
+* `/channels`
 * `/channel/:channelId/messages`
 * `/users/:userId`
 
