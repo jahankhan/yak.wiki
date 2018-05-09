@@ -2,7 +2,7 @@ Welcome to the yak wiki!
 
 # Yak Proposal
 
-[Yak Heroku]
+[Yak Heroku](https://yak1.herokuapp.com/#/)
 
 + [MVP List](MVP-List)
 + [Schema](schema)
